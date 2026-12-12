@@ -1,0 +1,85 @@
+{
+  "name": "dsh-go-browse-use",
+  "version": "1.14.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "scripts": {
+    "test": "node scripts/smoke.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dshGo": {
+    "v": 1,
+    "minApp": "1.3.0",
+    "title": {
+      "zh": "dsh-go-browse-use",
+      "en": "dsh-go-browse-use"
+    },
+    "icon": "globe",
+    "contributes": {
+      "panels": [
+        {
+          "id": "bbpanel",
+          "title": {
+            "zh": "浏览桥接",
+            "en": "Browse use"
+          },
+          "icon": "globe",
+          "placement": [
+            "features",
+            "session.tab"
+          ]
+        }
+      ],
+      "composer.actions": [
+        {
+          "id": "bbOpen",
+          "label": {
+            "zh": "浏览器桥接",
+            "en": "Bridge"
+          },
+          "icon": "globe"
+        }
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "description": "在 dsh-go 引擎里跑 browser-bridge 服务，并注册 `browser` 工具：读页面、抓链接、截图、点按钮。Firefox 与支持扩展的 Chromium 系浏览器都可用。",
+  "files": [
+    "lib",
+    "bridge",
+    "!bridge/data",
+    "cordis.patch.yml",
+    "package.json",
+    "LICENSE.txt",
+    "README.md"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "dsh-go",
+    "plugin",
+    "browser",
+    "bridge",
+    "dsh-plugin",
+    "dsh-bundle",
+    "firefox",
+    "chromium"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUNG-FELIX/dsh-go-browse-use.git"
+  },
+  "homepage": "https://github.com/YOUNG-FELIX/dsh-go-browse-use#readme",
+  "bugs": {
+    "url": "https://github.com/YOUNG-FELIX/dsh-go-browse-use/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "young-felix"
+}
