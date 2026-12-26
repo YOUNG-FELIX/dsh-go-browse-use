@@ -1,0 +1,6 @@
+{
+  "name": "browser-bridge-core",
+  "private": true,
+  "type": "commonjs",
+  "main": "bridge.cjs"
+}

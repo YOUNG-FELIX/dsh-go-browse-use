@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-browse-use",
-  "version": "1.14.0",
+  "version": "1.14.2",
   "type": "module",
   "main": "lib/index.js",
   "scripts": {
@@ -9,6 +9,11 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "dshReleases": {
+        "0.3.0-rc.1": "compatible"
+      }
     }
   },
   "dshGo": {
@@ -47,7 +52,7 @@
     }
   },
   "engines": {
-    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0"
   },
   "description": "在 dsh-go 引擎里跑 browser-bridge 服务，并注册 `browser` 工具：读页面、抓链接、截图、点按钮。Firefox 与支持扩展的 Chromium 系浏览器都可用。",
   "files": [
@@ -80,6 +85,5 @@
   },
   "publishConfig": {
     "access": "public"
-  },
-  "author": "young-felix"
+  }
 }
